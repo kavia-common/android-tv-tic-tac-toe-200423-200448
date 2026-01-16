@@ -1,0 +1,4 @@
+{
+    "command": "./gradlew dependencies",
+    "working_directory": "/home/kavia/workspace/code-generation/android-tv-tic-tac-toe-200423-200448/android_tv_frontend"
+}
